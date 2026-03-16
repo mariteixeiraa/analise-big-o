@@ -96,5 +96,4 @@ O Merge Sort divide a lista em partes menores até chegar em listas de tamanho 1
 # Linguagem utilizada
 
 Python 
-
 ---
